@@ -1,0 +1,11 @@
+<mat-toolbar>
+    <mat-toolbar-row>
+        <img src="./logo.png" alt=" green tech hub logo" class="logo" style="width: 90px;">
+<h1>GreenTechHub</h1>
+        <div class="mat-spacer"></div>
+        @for (option of options; track option.label){
+        <a mat-button [routerLink]="option.link" routerLinkActive="active">{{option.label | translate}}</a>
+        }
+        <app-language />
+    </mat-toolbar-row>
+</mat-toolbar>

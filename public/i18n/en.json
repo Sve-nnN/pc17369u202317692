@@ -1,0 +1,27 @@
+{
+    "option": {
+      "home": "Home",
+      "about": "View cards"
+    },
+    "about": {
+      "title": "About us",
+      "content": "ACME Learning Center is an Education Platform, part of ACME Corporation."
+    },
+    "home": {
+      "title": "Coding Resources CAtalogue",
+      "content": "Welcome to ACME Learning Center.",
+      "go-to-cards": "Go to Cards"
+    },
+    "page-not-found": {
+      "title": "Page not found",
+      "content": "The path <strong>{{ invalid_path }}</strong> is not valid.",
+      "go-home": "Go Home"
+    },
+    "footer": {
+      "rights": "Copyright © 2025 GreenTechHub. All rights reserved.",
+      "powered-by": "Desarrollado por Juan Angulo"
+    },
+    "resource":{
+        "read-more":"Read more"
+    }
+  }

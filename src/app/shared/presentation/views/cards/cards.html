@@ -1,0 +1,10 @@
+<div class="container-with-spacing">
+    <h1>{{'home.title'| translate}}</h1>
+    <p>{{'home.content'| translate}}</p>
+</div>
+<div class="container-resources">
+
+@for (resource of resourcesList; track resource.id) {
+  <app-article-item [resource]="resource"/>
+}
+</div>

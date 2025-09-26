@@ -1,0 +1,39 @@
+<mat-card class="resource-card">
+  <mat-card-header>
+    <mat-card-title-group>
+      <mat-card-title>{{ resource().description }}</mat-card-title>
+      <mat-card-subtitle> {{ resource().id | date:'medium'  }} </mat-card-subtitle>
+    </mat-card-title-group>
+  </mat-card-header>
+  <mat-card-content>
+    <p> {{ resource().description }}</p>
+    <!--list of topics-->
+    <ul>
+      @for (topic of resource().topics; track $index) {
+        <li>{{ topic }}</li>
+      }
+    </ul>
+    <!--list of levels-->
+    <ul>
+      @for (level of resource().levels; track $index) {
+
+      <li >{{ level }}</li>
+      }
+    </ul>
+  </mat-card-content>
+  <mat-card-actions class="actions-section">
+    <a [href]="resource().url" class="action-button" color="primary"
+       mat-button
+       target="_blank">{{ 'resource.read-more' | translate }}</a>
+    <span class="default-spacer"></span>
+    <a [href]="resource().url" class="action-button"
+       mat-button
+       target="_blank">{{ resource().description }}</a>
+    <button aria-label="Comments" color="white" mat-icon-button>
+      <mat-icon>comment</mat-icon>
+    </button>
+    <button (click)="shareResource()" aria-label="Share resource" color="white" mat-icon-button>
+      <mat-icon>share</mat-icon>
+    </button>
+  </mat-card-actions>
+</mat-card>
